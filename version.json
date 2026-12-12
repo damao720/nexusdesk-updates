@@ -1,8 +1,8 @@
 {
   "version": "1.0.86",
   "shellApi": 2,
-  "size": 754077,
-  "sha256": "dc37aa7720ca1ca54b6f3def6b437fe6fb5615db602682d11dae590fd5174eec",
-  "notes": "修复工作台连接、Telegram 设置与译文排版，新增手动翻译、自定义译文字号和颜色。",
-  "signature": "LP9stwTXjaNdWNxQfBPN3YKAWeZGnupVeQruLkmCTbJjF0lUVAj2RWODG9J21sqICHgJcBv79lnqhsV33X9rDQ=="
+  "size": 754093,
+  "sha256": "8139b9fbed11fdc106dd611e2e73fd3b2f99df104abdfa1ec57fdcfcf9084a7e",
+  "notes": "修复工作台连接、Telegram 设置与译文排版。增加手动翻译、译文字号和颜色。",
+  "signature": "1RrNIF3W6kb7GWWM67xqlNMwUtTdbM91arkthfiB6/S0J6ZyRRPUpxyKNr956gLkKOBU5KLA+sB9QgJ4Uo07AQ=="
 }
