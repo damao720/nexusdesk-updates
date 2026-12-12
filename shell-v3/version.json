@@ -1,0 +1,8 @@
+{
+  "version": "1.0.87",
+  "shellApi": 3,
+  "size": 780381,
+  "sha256": "bdebc2ce4aef956e9015f4e6a70315ff63bfce98c48362bf44961a9ff09f613a",
+  "notes": "当前 NexusDesk 更新通道已就绪。后续更新包含签名的界面和翻译预加载脚本。",
+  "signature": "lsesV2k46Iu0B90XsJCoQWHBiBBVDZgiKE2z5D0lfn0pq/YIfPQ+z4QxUSedOtMfHZZ2AQTosh09ULUHwrHfDA=="
+}
