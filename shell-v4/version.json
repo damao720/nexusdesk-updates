@@ -1,0 +1,8 @@
+{
+  "version": "1.0.88",
+  "shellApi": 4,
+  "size": 781839,
+  "sha256": "c23a4a5644a3e33913cdcc5ae3f8bb26621aa688d5f30464e46f72a31b238a2c",
+  "notes": "修复账号语种保存、Signal 旧资料解密、语音翻译和连接状态显示。",
+  "signature": "T9XAUjcDgDBPgsmgdHLngugStB5yHRAksCX39RYbJDgGj397k9h11Fo9qD2FWOovZdszJQJFWvhqX4BFo9xeDw=="
+}
