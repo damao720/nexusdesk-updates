@@ -1,8 +1,8 @@
 {
-  "version": "1.0.95",
+  "version": "1.0.96",
   "shellApi": 5,
-  "size": 1016617,
-  "sha256": "91faf889eb74d13b348aa5831853b5877eb570aafbb24168660c3536dc671feb",
-  "notes": "修复切换主题后双语译文颜色未及时适配气泡亮度的问题。",
-  "signature": "OEkd4rZKQ/2EJOXLPQ3iFubwKDNDEbwdTrgZTrXqiFYmUGR6knqVFtOFotQ/MWoEqoap0zXqsRvj7/CX/9PsCA=="
+  "size": 1018996,
+  "sha256": "8ee20b4bc4e95884ada51120663710aa7e7a4f3ac283c2d850198dbaff29f0f9",
+  "notes": "修复 WhatsApp 半收缩时的残留竖线和 Telegram 聊天区右侧裁切，改善紫色气泡的译文对比度，恢复 Signal 会话栏手动收起按钮与文转音入口。",
+  "signature": "cn2KWQ8JhM1TQ+RhOJTX0jJOj95Etcuz9d5aMvCvMjE6pnilZtIu3Slu3ow6kg2uAByAfEDLWCQjarTNuaqyCw=="
 }
