@@ -1,8 +1,8 @@
 {
-  "version": "1.0.91",
+  "version": "1.0.92",
   "shellApi": 5,
-  "size": 1017873,
-  "sha256": "575bc63e2a41bcc805cf62d55272b3e692dd6a44074db5fa9809309f80e5f288",
-  "notes": "提亮极简白主页的壁纸背景，保留人物细节。",
-  "signature": "r6Vc/nFAlZMzRoDNGzwQ3bV4tafGdc22vtzuStdxDd/vvNOxISaeWiJL43t5pWFa4YYflQ5ykQ3coSrVywSODw=="
+  "size": 1019594,
+  "sha256": "4b063ced17ad2c16746d51816bdec164b46368d8f7d0726815922f686e2282cd",
+  "notes": "翻译胶囊支持拖动与双击复位，补回 WhatsApp 窄栏新建对话与更多菜单，优化 Telegram 宽屏和附件尺寸，移除添加 Signal 时的代理文字提示。",
+  "signature": "ArKLXrt/EKkkZQrVYD1BRYzg+mguIII0G5UOMt3yPxhkKNZVQvJRthWRFGB0m2kg3Z5dGxWCdip3vLEwS9PjDg=="
 }
