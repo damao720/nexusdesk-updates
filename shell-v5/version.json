@@ -1,8 +1,8 @@
 {
-  "version": "1.0.94",
+  "version": "1.0.95",
   "shellApi": 5,
-  "size": 1016774,
-  "sha256": "7bb4e27224485b04ad19543dadab097fba4264e31c2a3ceefa7e2f83b556bbd7",
-  "notes": "修复 Telegram 输入区宽度限制，让一键重连图标在不同界面缩放下保持清晰。",
-  "signature": "nYNPmiRt0XxqWr2Ima7ROovzUJjwXSBMYJ28RwclOZ8tMP03KIpdZxVbA/1aE6wGDc7kO2YDLPHZDSQI6gcVDA=="
+  "size": 1016617,
+  "sha256": "91faf889eb74d13b348aa5831853b5877eb570aafbb24168660c3536dc671feb",
+  "notes": "修复切换主题后双语译文颜色未及时适配气泡亮度的问题。",
+  "signature": "OEkd4rZKQ/2EJOXLPQ3iFubwKDNDEbwdTrgZTrXqiFYmUGR6knqVFtOFotQ/MWoEqoap0zXqsRvj7/CX/9PsCA=="
 }
