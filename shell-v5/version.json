@@ -1,8 +1,8 @@
 {
-  "version": "1.0.90",
+  "version": "1.0.91",
   "shellApi": 5,
-  "size": 1017805,
-  "sha256": "7784773f48e78967f4663672960cdc5a0de39f5c3bc3b900598a2e7e6e7c5cfd",
-  "notes": "靛蓝赤香主页恢复全屏壁纸。渐变半透明叠在壁纸上，保留标题卡片和靛蓝赤香配色。",
-  "signature": "hLr8D+NoM0ghSfUz8QDFz0j29DlXPIJw0aecXx1e3zkAWZiZzRwOI/StQO+F9x3Ftr9z49lmgejGPHiMtOuCDA=="
+  "size": 1017873,
+  "sha256": "575bc63e2a41bcc805cf62d55272b3e692dd6a44074db5fa9809309f80e5f288",
+  "notes": "提亮极简白主页的壁纸背景，保留人物细节。",
+  "signature": "r6Vc/nFAlZMzRoDNGzwQ3bV4tafGdc22vtzuStdxDd/vvNOxISaeWiJL43t5pWFa4YYflQ5ykQ3coSrVywSODw=="
 }
