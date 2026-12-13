@@ -1,8 +1,8 @@
 {
-  "version": "1.0.92",
+  "version": "1.0.94",
   "shellApi": 5,
-  "size": 1019594,
-  "sha256": "4b063ced17ad2c16746d51816bdec164b46368d8f7d0726815922f686e2282cd",
-  "notes": "翻译胶囊支持拖动与双击复位，补回 WhatsApp 窄栏新建对话与更多菜单，优化 Telegram 宽屏和附件尺寸，移除添加 Signal 时的代理文字提示。",
-  "signature": "ArKLXrt/EKkkZQrVYD1BRYzg+mguIII0G5UOMt3yPxhkKNZVQvJRthWRFGB0m2kg3Z5dGxWCdip3vLEwS9PjDg=="
+  "size": 1016774,
+  "sha256": "7bb4e27224485b04ad19543dadab097fba4264e31c2a3ceefa7e2f83b556bbd7",
+  "notes": "修复 Telegram 输入区宽度限制，让一键重连图标在不同界面缩放下保持清晰。",
+  "signature": "nYNPmiRt0XxqWr2Ima7ROovzUJjwXSBMYJ28RwclOZ8tMP03KIpdZxVbA/1aE6wGDc7kO2YDLPHZDSQI6gcVDA=="
 }
