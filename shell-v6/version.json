@@ -1,8 +1,8 @@
 {
-  "version": "1.1.11",
+  "version": "1.1.12",
   "shellApi": 6,
-  "size": 9022385,
-  "sha256": "7901b31f030e62143ef3062599b135d655b498b596dd6563a7882bdaedd2ddf9",
-  "notes": "彻底修复 Telegram 任意缩放下 Esc 与返回箭头关闭聊天窗",
-  "signature": "CM4GEwf1WtJlPUtdRjsugxJ5b1PdE7vULqr79plyD6rFDGJHJeK3wiPAY+by5kqN9Sdio2rIDaSOG2KROtavCA=="
+  "size": 9022482,
+  "sha256": "83790b080f3e660308eccaf4040306fb980eb40dbe374695928d6374c3b43e9d",
+  "notes": "修复 Telegram 归档列表空白与 Esc 退出归档页",
+  "signature": "nCBsSzQutQ1Ql1WBKKSRZrqyxBihSFfkxAkbWs+N8pBDLvJu7EpP516xvaHnKAmZ3RdguMAkV3t1ZwCf5N0+Bw=="
 }
