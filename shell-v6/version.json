@@ -1,8 +1,8 @@
 {
-  "version": "1.1.31",
+  "version": "1.1.32",
   "shellApi": 6,
-  "size": 9033926,
-  "sha256": "7adc553718ee4a38752f8048d0d7b04415cc5ba07e67065637005b891b027cfd",
-  "notes": "Verified fix: colored bubble translation contrast, Signal rail cleanup, WhatsApp Calls/Status 308px, Telegram composer & contacts bar",
-  "signature": "grRLeWeQyYnvMMKitPYF9gplaBBuyg8Ni9ngndmiMeYy7jVkiVtNnzUtqT7plEgs9d00fwI2sgE2dGk16/kuBA=="
+  "size": 9035172,
+  "sha256": "7376c7e8e33cca49d3dfe4405f0179c844ebc891eecf79c798e554096f7eb41c",
+  "notes": "1.1.32 修复 WhatsApp 通话侧栏缩栏与内容对齐、Signal 彩色气泡译文对比度与侧栏收起优化",
+  "signature": "fA/hh32ByVQ3c1aV8/OQdLjWMPiRo+/ze3Xug1x0xXREKVz07TlB20HuantRjP8zuPchU9YuDlxkGeIFVgHdBw=="
 }
