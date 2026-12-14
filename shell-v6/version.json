@@ -1,8 +1,8 @@
 {
-  "version": "1.1.22",
+  "version": "1.1.25",
   "shellApi": 6,
-  "size": 9029513,
-  "sha256": "d0a4177bb6e037e68146c03bc88bb2216b815d62ebb1bdfd02a7b045ed4cbe67",
-  "notes": "修复Telegram浅色模式关闭会话后选中行文字变白隐身",
-  "signature": "+Jvgzmt581ALmB9j2OxMpuog7ScnPTBvWO2vD10BVmc5d6drRFzkVBbacXc3BNPsBBOl+fi27pA2UyhyFBcsBA=="
+  "size": 9030083,
+  "sha256": "65a7c50d778c601420d5a752eeb070efee1a30c748d50d1ab5d909daa9646a65",
+  "notes": "修复Telegram引用/编辑/表情面板时按Esc先取消不直接关聊",
+  "signature": "AZv72wj/lmcfsNUZIUNJJ28FPIYXNFmyMAyRDSFAhLKGGOgzDajkkzhZEnbz5KJO4aBUwNfwtZRr+EsONfZ4Bg=="
 }
