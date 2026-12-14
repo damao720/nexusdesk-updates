@@ -1,8 +1,8 @@
 {
-  "version": "1.1.3",
+  "version": "1.1.4",
   "shellApi": 6,
-  "size": 9016407,
-  "sha256": "7ad788275a9db0fbc938c8aa0f3e24ace14a1020d8982dd5a91e1d585a5a0cc0",
-  "notes": "修复 WhatsApp「⋮」左侧缩放按钮缺失，并提供顶栏备用入口。修复 Telegram Web K 点开会话后左栏消失或被聊天区覆盖。",
-  "signature": "Jnb9HXOdcqIjdWqYj66SGKbpfWhlqvxlTnM309xH7fzwU1lAGdWxkDYZcT8sqdVPeTCp65nolFn93vDlkmsRAQ=="
+  "size": 9018737,
+  "sha256": "f5790511c0206559a601d730679f417f451198d04554816605c29bd9913c76f2",
+  "notes": "更新 WhatsApp、Telegram 布局及聊天翻译界面。",
+  "signature": "T9yGaB4mfzQARGrRnMpHToVML8BqjMSHQNeIwGsyOs6vsvIS8NiR7T5eVZ86LPJBZMAtQIqBjaZxHL9RZNKkDQ=="
 }
