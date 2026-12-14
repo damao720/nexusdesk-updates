@@ -1,8 +1,8 @@
 {
-  "version": "1.1.16",
+  "version": "1.1.17",
   "shellApi": 6,
-  "size": 9027475,
-  "sha256": "6617d0752fbd1e2d263925af03945f776d6f0072e4d560ae5dd804b83f543b16",
-  "notes": "修复Telegram头像重叠与WhatsApp缩栏并全平台100%清晰化",
-  "signature": "7pLmkqrIghoJ2Sw8fqmHiyL0Ob6R7NlfSG0dIPIyKg1FUwLQxS85/i3wGQioY+QmeaGYwB4HvD705wrKa1YNAw=="
+  "size": 9027747,
+  "sha256": "5fb3141d830168f78491619b343855d41c8d9a508cac15c8b0337238ef98d27d",
+  "notes": "修复Telegram在线状态点与设置行防错位并补全未读白名单",
+  "signature": "UoyE8pyIFBGrN1M6ohGP2myLFika5DcOrOasvzMiE/YjMpZQd+Gi/Bsfl4AxTZksxyNt2earUCpBO7dfAKA9Dw=="
 }
