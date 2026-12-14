@@ -1,8 +1,8 @@
 {
-  "version": "1.1.14",
+  "version": "1.1.15",
   "shellApi": 6,
-  "size": 9027039,
-  "sha256": "f85661ea1275aa6b8766229711a188a073d0927fda70ab31821fd6a58e1ae0a0",
-  "notes": "全平台100%原生清晰渲染+窄窗紧凑排版+Telegram未读红点",
-  "signature": "dLycnjfcw47NtR5YgQxY4Wg6GcEgYqghzXKeHAeP0xfb7SRct1GnoSEt4gJy6MYUQ0jFRlBEfk7e3x7lyvyPAg=="
+  "size": 9027407,
+  "sha256": "3bec50335394b87778b1a0861d0e72df96e37707cc7f7dc51aa5f0e7a6677233",
+  "notes": "全平台100%原生清晰渲染+窄窗比例优化+Signal清晰化+Telegram未读红点",
+  "signature": "9D+Q9RpWyk8AR5iI6LMIc4ddIPd1fjHNh7BnLj7eKD/XHolsvUtva3SbPcXEtaTce4oGcG07jXN3Cct45ukiCA=="
 }
