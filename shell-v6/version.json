@@ -1,8 +1,8 @@
 {
-  "version": "1.1.28",
+  "version": "1.1.29",
   "shellApi": 6,
-  "size": 9031717,
-  "sha256": "680ac758d6e7719d9aa8fbdbaa1e66fc3cf9cc70c13b53e1db8f744660936bc9",
-  "notes": "Fix Telegram unread divider edge alignment + WhatsApp smooth drawer & 308px 3-pill sidebar",
-  "signature": "+GBQz9gu9i5+sYDDtZqUbquGMZcZjABDvrwZxw7cFk+yLt2JjOswAaRvuY/2S6LIF2T9FGHI+OKyJCFHBtShDA=="
+  "size": 9032004,
+  "sha256": "7e51da1dda4680aaee2a181385ef29db442031d9ba3b93a3989973a177b059b4",
+  "notes": "Keep WhatsApp compact across Calls/Status/Communities, fix dark-mode toggle visibility & remove false toast",
+  "signature": "JhMXMiPIi10WnQxgmjak/2UvFDK9DHubu7KdfBKlWWAeIYiL9pYPF362PtC55yJXB8oQrRzUJBi+M6GMgA+AAQ=="
 }
