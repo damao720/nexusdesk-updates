@@ -1,8 +1,8 @@
 {
-  "version": "1.1.19",
+  "version": "1.1.21",
   "shellApi": 6,
-  "size": 9028765,
-  "sha256": "4527ddf75d7be5ba843801d82fa9b09e993eeaf2d3fbc8e40d50ae06801442a9",
-  "notes": "修复Signal自动锁定100%缩放失效Bug+长短消息翻译提速",
-  "signature": "/O4ta4l93eqc28dcWo2sdKW0CsRHwqW6xFHILzXMTLet9wE73IJaWyWEc8hlMjnzGWP2FUTRZYhYJZRnruTuBg=="
+  "size": 9029186,
+  "sha256": "1f9903afb8c8b75396f87f8b1577828a0770a17a0a76d7dda22743a06d4aa1c6",
+  "notes": "Signal 100%紧凑清晰排版+全平台清晰化+翻译提速+Telegram和WhatsApp修复",
+  "signature": "bEnHtt3/Yzwu3Di0AOBcDm6X8sDbvQgqK55O02Gjjdk6Rf434XA8PEQXN4jxEB169DgjfkNbgvz6wdkmjMnbBA=="
 }
