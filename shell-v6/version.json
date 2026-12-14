@@ -1,8 +1,8 @@
 {
-  "version": "1.1.13",
+  "version": "1.1.14",
   "shellApi": 6,
-  "size": 9025105,
-  "sha256": "6094cc1af7903638030022f160795195d639d35c02c4b1fa74ee15566f81f3ba",
-  "notes": "修复 Telegram 左侧未读红点与后台未读统计",
-  "signature": "daWxyUP+HCZEZQzuNYepd3bqebm4FSCwP2Zbh2upcZ1V6PQZO88qIkBQbQbMe1a/b+zD5hdMkOeyZYgBhnMYBg=="
+  "size": 9027039,
+  "sha256": "f85661ea1275aa6b8766229711a188a073d0927fda70ab31821fd6a58e1ae0a0",
+  "notes": "全平台100%原生清晰渲染+窄窗紧凑排版+Telegram未读红点",
+  "signature": "dLycnjfcw47NtR5YgQxY4Wg6GcEgYqghzXKeHAeP0xfb7SRct1GnoSEt4gJy6MYUQ0jFRlBEfk7e3x7lyvyPAg=="
 }
