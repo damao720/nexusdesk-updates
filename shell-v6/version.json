@@ -1,8 +1,8 @@
 {
-  "version": "1.1.29",
+  "version": "1.1.30",
   "shellApi": 6,
-  "size": 9032004,
-  "sha256": "7e51da1dda4680aaee2a181385ef29db442031d9ba3b93a3989973a177b059b4",
-  "notes": "Keep WhatsApp compact across Calls/Status/Communities, fix dark-mode toggle visibility & remove false toast",
-  "signature": "JhMXMiPIi10WnQxgmjak/2UvFDK9DHubu7KdfBKlWWAeIYiL9pYPF362PtC55yJXB8oQrRzUJBi+M6GMgA+AAQ=="
+  "size": 9033883,
+  "sha256": "1ef4721055614e890238fcc2eaaf9d3eea60f3d4cc5482d915af06efa166e21c",
+  "notes": "Signal hide blue calls icon, Telegram photo/send-btn/contacts/unread-badge fixes & WhatsApp unified 308px across all tabs",
+  "signature": "OW+w//K2rBw8O49Ihzq5+KoW2pLltv5qXJ5gU9gY9ajdWJzxS8OIFhyYazMmXYdCM0MKlMexoMfj/bEL0fcVAQ=="
 }
