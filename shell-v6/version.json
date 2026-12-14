@@ -1,8 +1,8 @@
 {
-  "version": "1.1.8",
+  "version": "1.1.9",
   "shellApi": 6,
-  "size": 9019751,
-  "sha256": "864222e07a4ec55c674ad40853360cf652356041368c5c221344bcac20cb6404",
-  "notes": "放大左侧折叠图标并恢复随窗口自适应缩放",
-  "signature": "qknisjEOVKlV/xaS4/dKb2BJOlL2UT7l5vYAuEs7dTkiyEfECcZkys5oLO38F0dfrH/ey5zr5+uPuQVKe/HcAg=="
+  "size": 9021263,
+  "sha256": "f2f543bf24cd92641345696bcc1e8dadd9b0dd30788e736a14a80bdd4112435d",
+  "notes": "修复 Teams 个人版直达、Telegram 展开遮挡顶栏错位以及 Esc/返回箭头关聊天",
+  "signature": "5d8h54y42zwt61SRKHT5AqvjtWqQlz7dWW/Cj2EnAHcpx2D+qiKFtylN9mokU4UTcHgFy2TcSNVWSzXE7080CQ=="
 }
