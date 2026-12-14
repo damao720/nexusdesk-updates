@@ -1,8 +1,8 @@
 {
-  "version": "1.1.30",
+  "version": "1.1.31",
   "shellApi": 6,
-  "size": 9033883,
-  "sha256": "1ef4721055614e890238fcc2eaaf9d3eea60f3d4cc5482d915af06efa166e21c",
-  "notes": "Signal hide blue calls icon, Telegram photo/send-btn/contacts/unread-badge fixes & WhatsApp unified 308px across all tabs",
-  "signature": "OW+w//K2rBw8O49Ihzq5+KoW2pLltv5qXJ5gU9gY9ajdWJzxS8OIFhyYazMmXYdCM0MKlMexoMfj/bEL0fcVAQ=="
+  "size": 9033926,
+  "sha256": "7adc553718ee4a38752f8048d0d7b04415cc5ba07e67065637005b891b027cfd",
+  "notes": "Verified fix: colored bubble translation contrast, Signal rail cleanup, WhatsApp Calls/Status 308px, Telegram composer & contacts bar",
+  "signature": "grRLeWeQyYnvMMKitPYF9gplaBBuyg8Ni9ngndmiMeYy7jVkiVtNnzUtqT7plEgs9d00fwI2sgE2dGk16/kuBA=="
 }
