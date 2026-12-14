@@ -1,8 +1,8 @@
 {
-  "version": "1.1.2",
+  "version": "1.1.3",
   "shellApi": 6,
-  "size": 9016123,
-  "sha256": "70d501994dfbd3766fc01fa0cc7c06457c2abd2a26ed1e65c166dd94a98e0861",
-  "notes": "验证新签名通道，保留 DM1.0.2 的全部功能。",
-  "signature": "5qQ3+6M+fWFjF1EFkGrR0B77BkSlSDwoIhlHbdOr5r+c/5eTzK7qCmh78sozp1VLYHIVUSfnk+1Z4YsW+txbAw=="
+  "size": 9016407,
+  "sha256": "7ad788275a9db0fbc938c8aa0f3e24ace14a1020d8982dd5a91e1d585a5a0cc0",
+  "notes": "修复 WhatsApp「⋮」左侧缩放按钮缺失，并提供顶栏备用入口。修复 Telegram Web K 点开会话后左栏消失或被聊天区覆盖。",
+  "signature": "Jnb9HXOdcqIjdWqYj66SGKbpfWhlqvxlTnM309xH7fzwU1lAGdWxkDYZcT8sqdVPeTCp65nolFn93vDlkmsRAQ=="
 }
