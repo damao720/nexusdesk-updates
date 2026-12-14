@@ -1,8 +1,8 @@
 {
-  "version": "1.1.12",
+  "version": "1.1.13",
   "shellApi": 6,
-  "size": 9022482,
-  "sha256": "83790b080f3e660308eccaf4040306fb980eb40dbe374695928d6374c3b43e9d",
-  "notes": "修复 Telegram 归档列表空白与 Esc 退出归档页",
-  "signature": "nCBsSzQutQ1Ql1WBKKSRZrqyxBihSFfkxAkbWs+N8pBDLvJu7EpP516xvaHnKAmZ3RdguMAkV3t1ZwCf5N0+Bw=="
+  "size": 9025105,
+  "sha256": "6094cc1af7903638030022f160795195d639d35c02c4b1fa74ee15566f81f3ba",
+  "notes": "修复 Telegram 左侧未读红点与后台未读统计",
+  "signature": "daWxyUP+HCZEZQzuNYepd3bqebm4FSCwP2Zbh2upcZ1V6PQZO88qIkBQbQbMe1a/b+zD5hdMkOeyZYgBhnMYBg=="
 }
