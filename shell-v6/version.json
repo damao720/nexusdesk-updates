@@ -1,8 +1,8 @@
 {
-  "version": "1.1.33",
+  "version": "1.1.34",
   "shellApi": 6,
-  "size": 9035159,
-  "sha256": "a629a11421338825e78fef870c13f1b3e1f1eb6aff04f71c4a963c70bdce8ca7",
-  "notes": "1.1.33 恢复 Telegram 左侧栏右下角蓝色新建按钮原生比例",
-  "signature": "na5Pnn5fQ4YvbWEXB0YMnT4I430+Qd19WtDog5Axslz/wapb1hMg3tdx0xm+Gryl1BnQURKnDkwyj11zB0MiBQ=="
+  "size": 9035094,
+  "sha256": "403cc22fd2f2096f45a0315d1b85ef6706e5f3aa1dd1ea3233ae1d995b567b27",
+  "notes": "1.1.34 移除 Signal 列表头像 40px 强压规则，解决缩放下头像双重缩小发糊问题",
+  "signature": "XQlk4qYZc0u0t62OAkCIJ8jQ1CR1LOPAtVToVZ6b7Vw+a73M2cT16dtM1FgquyEYqxFNJbCO1fJdD94mF8seAg=="
 }
