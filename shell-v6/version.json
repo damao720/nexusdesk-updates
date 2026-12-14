@@ -1,8 +1,8 @@
 {
-  "version": "1.1.21",
+  "version": "1.1.22",
   "shellApi": 6,
-  "size": 9029186,
-  "sha256": "1f9903afb8c8b75396f87f8b1577828a0770a17a0a76d7dda22743a06d4aa1c6",
-  "notes": "Signal 100%紧凑清晰排版+全平台清晰化+翻译提速+Telegram和WhatsApp修复",
-  "signature": "bEnHtt3/Yzwu3Di0AOBcDm6X8sDbvQgqK55O02Gjjdk6Rf434XA8PEQXN4jxEB169DgjfkNbgvz6wdkmjMnbBA=="
+  "size": 9029513,
+  "sha256": "d0a4177bb6e037e68146c03bc88bb2216b815d62ebb1bdfd02a7b045ed4cbe67",
+  "notes": "修复Telegram浅色模式关闭会话后选中行文字变白隐身",
+  "signature": "+Jvgzmt581ALmB9j2OxMpuog7ScnPTBvWO2vD10BVmc5d6drRFzkVBbacXc3BNPsBBOl+fi27pA2UyhyFBcsBA=="
 }
