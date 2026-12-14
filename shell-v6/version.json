@@ -1,8 +1,8 @@
 {
-  "version": "1.1.15",
+  "version": "1.1.16",
   "shellApi": 6,
-  "size": 9027407,
-  "sha256": "3bec50335394b87778b1a0861d0e72df96e37707cc7f7dc51aa5f0e7a6677233",
-  "notes": "全平台100%原生清晰渲染+窄窗比例优化+Signal清晰化+Telegram未读红点",
-  "signature": "9D+Q9RpWyk8AR5iI6LMIc4ddIPd1fjHNh7BnLj7eKD/XHolsvUtva3SbPcXEtaTce4oGcG07jXN3Cct45ukiCA=="
+  "size": 9027475,
+  "sha256": "6617d0752fbd1e2d263925af03945f776d6f0072e4d560ae5dd804b83f543b16",
+  "notes": "修复Telegram头像重叠与WhatsApp缩栏并全平台100%清晰化",
+  "signature": "7pLmkqrIghoJ2Sw8fqmHiyL0Ob6R7NlfSG0dIPIyKg1FUwLQxS85/i3wGQioY+QmeaGYwB4HvD705wrKa1YNAw=="
 }
