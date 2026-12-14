@@ -1,8 +1,8 @@
 {
-  "version": "1.1.9",
+  "version": "1.1.10",
   "shellApi": 6,
-  "size": 9021263,
-  "sha256": "f2f543bf24cd92641345696bcc1e8dadd9b0dd30788e736a14a80bdd4112435d",
-  "notes": "修复 Teams 个人版直达、Telegram 展开遮挡顶栏错位以及 Esc/返回箭头关聊天",
-  "signature": "5d8h54y42zwt61SRKHT5AqvjtWqQlz7dWW/Cj2EnAHcpx2D+qiKFtylN9mokU4UTcHgFy2TcSNVWSzXE7080CQ=="
+  "size": 9022043,
+  "sha256": "11c004830c45c4e21992ddfb4e80ae0623b2dd1fa6ad999e18c032686e33aff7",
+  "notes": "修复 Telegram 返回箭头/Esc 关聊天、深度审计细节并放大未读红点",
+  "signature": "ET21AMmVlHhj3zHfjigCgGINIrvRhgOZ+ZZT8Yt4z/TQsVyeikS+IGLe4M8BseiCe9b/+Ffq9kEEzDM1BZZ4Cg=="
 }
