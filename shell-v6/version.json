@@ -1,8 +1,8 @@
 {
-  "version": "1.1.26",
+  "version": "1.1.27",
   "shellApi": 6,
-  "size": 9030350,
-  "sha256": "304ef2356e12e9d1ea752181b6e478e7f985e3df234268cee475ea15b3b4ded8",
-  "notes": "完整修复Telegram 5层Esc逐级退出逻辑",
-  "signature": "sVD3+qDjIp/bZy3mOSO0BN64iZ6xBbkrt4WFUoAhNB0ntg00TwHm4z1b07c0srldmUBFSWzO7UFIhPXGiaPsCw=="
+  "size": 9031373,
+  "sha256": "9e92f3eba51a3f776e75e79b72324c08364b9090382e5b655cbb9cfccc7bd4c9",
+  "notes": "Fix Telegram emoji panel auto-close, search ring alignment & WhatsApp 276px 3-pill sidebar",
+  "signature": "zH896NJufQlF0bnkxUr5syNGLdLL+bwsEtZOFCnKD5fldPVJDylslbIecau8HPKVOHH+fe/VD3aRT8XYNu56Ag=="
 }
