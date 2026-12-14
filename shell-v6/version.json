@@ -1,8 +1,8 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "shellApi": 6,
-  "size": 9018737,
-  "sha256": "f5790511c0206559a601d730679f417f451198d04554816605c29bd9913c76f2",
-  "notes": "更新 WhatsApp、Telegram 布局及聊天翻译界面。",
-  "signature": "T9yGaB4mfzQARGrRnMpHToVML8BqjMSHQNeIwGsyOs6vsvIS8NiR7T5eVZ86LPJBZMAtQIqBjaZxHL9RZNKkDQ=="
+  "size": 9019428,
+  "sha256": "03ed22ca1764cd420589fde629649078442453a9ffce7590325eee4ced074c9b",
+  "notes": "更新聊天页面布局与翻译工具。",
+  "signature": "+9PW50SdWbMbA9blK7Yn5Flfd8aQlf1NbVxiMAhWu3yHsY2VKC70ngosP7q3j5fwzpxX/6jaKmUzbLrm0sbsAQ=="
 }
