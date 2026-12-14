@@ -1,8 +1,8 @@
 {
-  "version": "1.1.27",
+  "version": "1.1.28",
   "shellApi": 6,
-  "size": 9031373,
-  "sha256": "9e92f3eba51a3f776e75e79b72324c08364b9090382e5b655cbb9cfccc7bd4c9",
-  "notes": "Fix Telegram emoji panel auto-close, search ring alignment & WhatsApp 276px 3-pill sidebar",
-  "signature": "zH896NJufQlF0bnkxUr5syNGLdLL+bwsEtZOFCnKD5fldPVJDylslbIecau8HPKVOHH+fe/VD3aRT8XYNu56Ag=="
+  "size": 9031717,
+  "sha256": "680ac758d6e7719d9aa8fbdbaa1e66fc3cf9cc70c13b53e1db8f744660936bc9",
+  "notes": "Fix Telegram unread divider edge alignment + WhatsApp smooth drawer & 308px 3-pill sidebar",
+  "signature": "+GBQz9gu9i5+sYDDtZqUbquGMZcZjABDvrwZxw7cFk+yLt2JjOswAaRvuY/2S6LIF2T9FGHI+OKyJCFHBtShDA=="
 }
