@@ -1,8 +1,8 @@
 {
-  "version": "1.1.32",
+  "version": "1.1.33",
   "shellApi": 6,
-  "size": 9035172,
-  "sha256": "7376c7e8e33cca49d3dfe4405f0179c844ebc891eecf79c798e554096f7eb41c",
-  "notes": "1.1.32 修复 WhatsApp 通话侧栏缩栏与内容对齐、Signal 彩色气泡译文对比度与侧栏收起优化",
-  "signature": "fA/hh32ByVQ3c1aV8/OQdLjWMPiRo+/ze3Xug1x0xXREKVz07TlB20HuantRjP8zuPchU9YuDlxkGeIFVgHdBw=="
+  "size": 9035159,
+  "sha256": "a629a11421338825e78fef870c13f1b3e1f1eb6aff04f71c4a963c70bdce8ca7",
+  "notes": "1.1.33 恢复 Telegram 左侧栏右下角蓝色新建按钮原生比例",
+  "signature": "na5Pnn5fQ4YvbWEXB0YMnT4I430+Qd19WtDog5Axslz/wapb1hMg3tdx0xm+Gryl1BnQURKnDkwyj11zB0MiBQ=="
 }
