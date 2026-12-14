@@ -1,0 +1,8 @@
+{
+  "version": "1.1.1",
+  "shellApi": 6,
+  "size": 9016123,
+  "sha256": "70d501994dfbd3766fc01fa0cc7c06457c2abd2a26ed1e65c166dd94a98e0861",
+  "notes": "启用新签名更新渠道，首次需要覆盖安装 DM1.0.2。",
+  "signature": "2ePVsNSkbJ+B4+CROpWQ0eiIbQaJKpXQiTvZ/QGcX40aISUUoGP/9iYtp2vgqYNV0+qTT1iJ2Ki2q9Af2XcxBg=="
+}
