@@ -1,8 +1,8 @@
 {
-  "version": "1.1.6",
+  "version": "1.1.7",
   "shellApi": 6,
-  "size": 9019866,
-  "sha256": "b9753c969945f6e82f0740c97f4a3e76b51306ec84a31cbf34e81f597ebba30d",
-  "notes": "更新 NexusDesk 页面布局与聊天翻译组件。",
-  "signature": "Vl632vRZnccUWmQQlvETMqOzmtNrkILBAPzAc1Ef7ynUQU5r8lVpLkKi32MaLDQAXHdrMJVG4GdeT48xMWaUCA=="
+  "size": 9019968,
+  "sha256": "b8059520c603c5d6dcdc86a15ed8c23590920c3174dc224aa1850ed0f891ee11",
+  "notes": "更新 NexusDesk 页面布局和聊天翻译组件。",
+  "signature": "j9mS8eW7yhO29VLEH0549A5inH0zNFhIwjNOhYBeNt/5rn92z4jilblMA2Qukol3Oblrq7RkFaK/RNF1x1yyBQ=="
 }
